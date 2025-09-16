@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "es5",
+    "module": "commonjs",
+    "strict": false,
+    "noImplicitAny": false,
+    "esModuleInterop": true,
+    "allowUnreachableCode": false,
+    "sourceMap": true,
+    "strictPropertyInitialization": false,
+    "typeRoots": ["node_modules/@types", "typings"],
+    "lib": ["dom", "es2015.promise", "es5", "es2015", "es2017"]
+  }
+}

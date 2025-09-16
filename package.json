@@ -1,0 +1,56 @@
+{
+  "name": "typing-shooter-game",
+  "version": "1.0.0",
+  "description": "An innovative typing-based shooter game where your typing speed and accuracy determine your survival. Practice typing while playing an exciting action game with 20 progressive levels.",
+  "main": "index.js",
+  
+  "scripts": {
+    "start": "set NODE_OPTIONS=--openssl-legacy-provider && webpack-dev-server --config webpack/webpack.dev.js",
+    "build": "set NODE_OPTIONS=--openssl-legacy-provider && webpack --config webpack/webpack.prod.js"
+  },
+  "keywords": [
+    "typing-game",
+    "educational-game", 
+    "browser-game",
+    "typescript-game",
+    "phaser3",
+    "typing-practice",
+    "shooter-game",
+    "web-game", 
+    "html5-game",
+    "skill-improvement",
+    "typing-speed",
+    "educational-software",
+    "interactive-learning",
+    "typing-tutor",
+    "action-game",
+    "progressive-levels",
+    "typing-skills",
+    "keyboard-skills",
+    "educational-entertainment",
+    "learn-typing",
+    "typing-training",
+    "game-based-learning",
+    "typing-accuracy",
+    "wpm-improvement",
+    "typing-drill"
+  ],
+  "author": "Your Name <your-email@example.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "clean-webpack-plugin": "^1.0.0",
+    "copy-webpack-plugin": "^4.6.0",
+    "html-webpack-plugin": "^3.2.0",
+    "ts-loader": "^5.3.3",
+    "typescript": "^3.3.1",
+    "webpack": "^4.28.4",
+    "webpack-cli": "^3.2.1",
+    "webpack-dev-server": "^3.1.14",
+    "webpack-merge": "^4.2.1",
+    "webpack-obfuscator": "^0.18.0",
+    "workbox-webpack-plugin": "^3.6.3"
+  },
+  "dependencies": {
+    "phaser": "^3.16.2"
+  }
+}
